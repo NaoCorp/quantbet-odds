@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-12-25T21:07:57.045Z",
+  "updated_at": "2026-12-26T19:56:51.266Z",
   "window_hours": 72,
   "total_events": 13,
-  "credits_remaining": 250,
-  "credits_used": 250,
+  "credits_remaining": 240,
+  "credits_used": 260,
   "errors": [],
   "events": [
     {
-      "id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
+      "id": "ea74062cacb8d0c5b9267b578f2c63db",
       "sport_key": "soccer_epl",
       "sport_title": "EPL",
-      "commence_time": "2026-12-26T12:30:00Z",
-      "home_team": "Aston Villa",
-      "away_team": "Leeds United",
+      "commence_time": "2026-12-26T20:00:00Z",
+      "home_team": "Newcastle United",
+      "away_team": "Manchester City",
       "bookmakers": [
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:50Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Aston Villa",
-                  "price": 2.17
+                  "name": "Manchester City",
+                  "price": 1.93
                 },
                 {
-                  "name": "Leeds United",
-                  "price": 3.43
+                  "name": "Newcastle United",
+                  "price": 3.96
                 },
                 {
                   "name": "Draw",
-                  "price": 3.59
+                  "price": 3.92
                 }
               ]
             },
@@ -41,470 +41,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.88,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.01,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Aston Villa",
-                  "price": 2.19
-                },
-                {
-                  "name": "Leeds United",
-                  "price": 3.34
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.38
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.84,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.99,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Aston Villa",
-                  "price": 2.18
-                },
-                {
-                  "name": "Leeds United",
-                  "price": 3.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.58
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.88,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.99,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Aston Villa",
-                  "price": 2.22
-                },
-                {
-                  "name": "Leeds United",
-                  "price": 3.47
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.62
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.92,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.02,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Aston Villa",
-                  "price": 2.1
-                },
-                {
-                  "name": "Leeds United",
-                  "price": 3.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Aston Villa",
-                  "price": 2.16
-                },
-                {
-                  "name": "Leeds United",
-                  "price": 3.38
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.52
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.86,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.96,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "home_team": "Tottenham Hotspur",
-      "away_team": "Bournemouth",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3.24
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.61
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.95,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
                   "price": 1.93,
-                  "point": 2.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3.1
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.27
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.47
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.73,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.13,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3.24
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.29
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.62
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.76,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.15,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3.27
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.29
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.67
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.83,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.13,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Bournemouth",
-                  "price": 3.22
-                },
-                {
-                  "name": "Tottenham Hotspur",
-                  "price": 2.25
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.62
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.78,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.07,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a9308d139486c3c9767c76add61aada4",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "home_team": "Ipswich Town",
-      "away_team": "Brentford",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brentford",
-                  "price": 1.67
-                },
-                {
-                  "name": "Ipswich Town",
-                  "price": 4.86
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.38
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.94,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.94,
+                  "price": 1.98,
                   "point": 3
                 }
               ]
@@ -514,22 +56,22 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
+          "last_update": "2026-12-26T19:56:32Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Brentford",
-                  "price": 1.63
+                  "name": "Manchester City",
+                  "price": 1.89
                 },
                 {
-                  "name": "Ipswich Town",
-                  "price": 4.98
+                  "name": "Newcastle United",
+                  "price": 3.83
                 },
                 {
                   "name": "Draw",
-                  "price": 4.22
+                  "price": 3.8
                 }
               ]
             },
@@ -553,22 +95,22 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
+          "last_update": "2026-12-26T19:55:47Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Brentford",
-                  "price": 1.71
+                  "name": "Manchester City",
+                  "price": 1.93
                 },
                 {
-                  "name": "Ipswich Town",
-                  "price": 4.92
+                  "name": "Newcastle United",
+                  "price": 4.05
                 },
                 {
                   "name": "Draw",
-                  "price": 4.3
+                  "price": 3.95
                 }
               ]
             },
@@ -577,12 +119,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.95,
+                  "price": 1.9,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.92,
+                  "price": 1.96,
                   "point": 3
                 }
               ]
@@ -592,208 +134,18 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
+          "last_update": "2026-12-26T19:56:33Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Brentford",
-                  "price": 1.74
-                },
-                {
-                  "name": "Ipswich Town",
-                  "price": 4.83
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.31
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.65,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.45,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brentford",
-                  "price": 1.7
-                },
-                {
-                  "name": "Ipswich Town",
-                  "price": 4.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.9
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brentford",
-                  "price": 1.69
-                },
-                {
-                  "name": "Ipswich Town",
-                  "price": 4.7
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.2
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.6,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.38,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e2a2fa09d2bd02cdc67c863c701b4d39",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "home_team": "Fulham",
-      "away_team": "Brighton and Hove Albion",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
-                  "price": 1.85
-                },
-                {
-                  "name": "Fulham",
-                  "price": 4.32
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.81
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.07,
-                  "point": 2.75
-                },
-                {
-                  "name": "Under",
-                  "price": 1.83,
-                  "point": 2.75
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
+                  "name": "Manchester City",
                   "price": 1.87
                 },
                 {
-                  "name": "Fulham",
-                  "price": 4.16
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.61
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.83,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
-                  "price": 1.88
-                },
-                {
-                  "name": "Fulham",
-                  "price": 4.37
+                  "name": "Newcastle United",
+                  "price": 4.04
                 },
                 {
                   "name": "Draw",
@@ -806,509 +158,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.84,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.04,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
-                  "price": 1.97
-                },
-                {
-                  "name": "Fulham",
-                  "price": 4.09
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.78
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.84,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.11,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
-                  "price": 1.85
-                },
-                {
-                  "name": "Fulham",
-                  "price": 3.9
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.4
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Brighton and Hove Albion",
-                  "price": 1.92
-                },
-                {
-                  "name": "Fulham",
-                  "price": 3.98
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.68
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.79,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.05,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7064340b123ba9c9621fc6e531258efa",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T15:00:00Z",
-      "home_team": "Everton",
-      "away_team": "Sunderland",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.93
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.41
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.46
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 2.25
-                },
-                {
-                  "name": "Under",
-                  "price": 1.96,
-                  "point": 2.25
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.89
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.4
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.37
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.19,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.69,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.94
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.55
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.15,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.76,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.93
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.57
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.59
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.23,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.76,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.85
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.2
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Everton",
-                  "price": 1.88
-                },
-                {
-                  "name": "Sunderland",
-                  "price": 4.45
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.16,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.71,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "680ffa7384c1137e4ff2049506e55af2",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T17:30:00Z",
-      "home_team": "Hull City",
-      "away_team": "Liverpool",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 6.4
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.49
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.8
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.86,
-                  "point": 3
-                },
-                {
-                  "name": "Under",
-                  "price": 2.03,
-                  "point": 3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 6.04
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.54
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.51,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.59,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 6.65
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.5
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.9
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.92,
-                  "point": 3
-                },
-                {
-                  "name": "Under",
-                  "price": 1.95,
-                  "point": 3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 6.24
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.54
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.82
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.43,
+                  "price": 2.27,
                   "point": 3.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.66,
+                  "price": 1.64,
                   "point": 3.5
                 }
               ]
@@ -1318,243 +173,14 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 5.8
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.44
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.33
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Hull City",
-                  "price": 6.15
-                },
-                {
-                  "name": "Liverpool",
-                  "price": 1.52
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.75
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.36,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.61,
-                  "point": 3.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ea74062cacb8d0c5b9267b578f2c63db",
-      "sport_key": "soccer_epl",
-      "sport_title": "EPL",
-      "commence_time": "2026-12-26T20:00:00Z",
-      "home_team": "Newcastle United",
-      "away_team": "Manchester City",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:39Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester City",
-                  "price": 1.88
-                },
-                {
-                  "name": "Newcastle United",
-                  "price": 3.84
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.15
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.85,
-                  "point": 3
-                },
-                {
-                  "name": "Under",
-                  "price": 2.04,
-                  "point": 3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Manchester City",
-                  "price": 1.85
-                },
-                {
-                  "name": "Newcastle United",
-                  "price": 3.87
-                },
-                {
-                  "name": "Draw",
-                  "price": 3.94
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.54,
-                  "point": 2.5
-                },
-                {
-                  "name": "Under",
-                  "price": 2.51,
-                  "point": 2.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Manchester City",
-                  "price": 1.92
-                },
-                {
-                  "name": "Newcastle United",
-                  "price": 3.88
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.15
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.87,
-                  "point": 3
-                },
-                {
-                  "name": "Under",
-                  "price": 2,
-                  "point": 3
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Manchester City",
-                  "price": 1.93
-                },
-                {
-                  "name": "Newcastle United",
-                  "price": 3.94
-                },
-                {
-                  "name": "Draw",
-                  "price": 4.11
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.45,
-                  "point": 3.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.65,
-                  "point": 3.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Manchester City",
-                  "price": 1.85
+                  "price": 1.91
                 },
                 {
                   "name": "Newcastle United",
@@ -1562,7 +188,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 3.8
+                  "price": 3.5
                 }
               ]
             }
@@ -1571,22 +197,22 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
+          "last_update": "2026-12-26T19:56:30Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester City",
-                  "price": 1.9
+                  "price": 1.97
                 },
                 {
                   "name": "Newcastle United",
-                  "price": 3.88
+                  "price": 3.82
                 },
                 {
                   "name": "Draw",
-                  "price": 4.05
+                  "price": 3.82
                 }
               ]
             },
@@ -1595,12 +221,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 2.38,
+                  "price": 2.4,
                   "point": 3.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.6,
+                  "price": 1.59,
                   "point": 3.5
                 }
               ]
@@ -1620,7 +246,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:50Z",
           "markets": [
             {
               "key": "h2h",
@@ -1631,11 +257,11 @@
                 },
                 {
                   "name": "Coventry City",
-                  "price": 4.74
+                  "price": 4.76
                 },
                 {
                   "name": "Draw",
-                  "price": 4.4
+                  "price": 4.36
                 }
               ]
             },
@@ -1644,12 +270,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.94,
+                  "price": 2,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.94,
+                  "price": 1.89,
                   "point": 3
                 }
               ]
@@ -1659,22 +285,22 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
+          "last_update": "2026-12-26T19:56:32Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Chelsea",
-                  "price": 1.63
+                  "price": 1.66
                 },
                 {
                   "name": "Coventry City",
-                  "price": 4.9
+                  "price": 4.79
                 },
                 {
                   "name": "Draw",
-                  "price": 4.27
+                  "price": 4.17
                 }
               ]
             },
@@ -1683,12 +309,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.54,
+                  "price": 1.59,
                   "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "price": 2.51,
+                  "price": 2.4,
                   "point": 2.5
                 }
               ]
@@ -1698,7 +324,7 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
+          "last_update": "2026-12-26T19:55:47Z",
           "markets": [
             {
               "key": "h2h",
@@ -1737,14 +363,14 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
+          "last_update": "2026-12-26T19:56:33Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Chelsea",
-                  "price": 1.72
+                  "price": 1.73
                 },
                 {
                   "name": "Coventry City",
@@ -1752,7 +378,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 4.45
+                  "price": 4.37
                 }
               ]
             },
@@ -1761,13 +387,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 2.41,
-                  "point": 3.5
+                  "price": 1.64,
+                  "point": 2.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.67,
-                  "point": 3.5
+                  "price": 2.46,
+                  "point": 2.5
                 }
               ]
             }
@@ -1776,7 +402,7 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:39Z",
           "markets": [
             {
               "key": "h2h",
@@ -1800,14 +426,14 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
+          "last_update": "2026-12-26T19:56:30Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Chelsea",
-                  "price": 1.67
+                  "price": 1.68
                 },
                 {
                   "name": "Coventry City",
@@ -1815,7 +441,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 4.33
+                  "price": 4.25
                 }
               ]
             },
@@ -1824,12 +450,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 2.34,
+                  "price": 2.44,
                   "point": 3.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.62,
+                  "price": 1.57,
                   "point": 3.5
                 }
               ]
@@ -1849,22 +475,22 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:50Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester United",
-                  "price": 2.05
+                  "price": 2.13
                 },
                 {
                   "name": "Nottingham Forest",
-                  "price": 3.56
+                  "price": 3.39
                 },
                 {
                   "name": "Draw",
-                  "price": 3.8
+                  "price": 3.75
                 }
               ]
             },
@@ -1873,12 +499,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 2.03,
+                  "price": 2,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.86,
+                  "price": 1.89,
                   "point": 3
                 }
               ]
@@ -1888,22 +514,22 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
+          "last_update": "2026-12-26T19:56:32Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester United",
-                  "price": 2.05
+                  "price": 2.07
                 },
                 {
                   "name": "Nottingham Forest",
-                  "price": 3.38
+                  "price": 3.34
                 },
                 {
                   "name": "Draw",
-                  "price": 3.74
+                  "price": 3.71
                 }
               ]
             },
@@ -1927,18 +553,18 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
+          "last_update": "2026-12-26T19:55:47Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester United",
-                  "price": 2.08
+                  "price": 2.1
                 },
                 {
                   "name": "Nottingham Forest",
-                  "price": 3.55
+                  "price": 3.51
                 },
                 {
                   "name": "Draw",
@@ -1951,12 +577,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.98,
+                  "price": 2.05,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.89,
+                  "price": 1.83,
                   "point": 3
                 }
               ]
@@ -1966,14 +592,14 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
+          "last_update": "2026-12-26T19:56:33Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester United",
-                  "price": 2.1
+                  "price": 2.09
                 },
                 {
                   "name": "Nottingham Forest",
@@ -1981,7 +607,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 3.88
+                  "price": 3.9
                 }
               ]
             },
@@ -2005,7 +631,7 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:39Z",
           "markets": [
             {
               "key": "h2h",
@@ -2029,22 +655,22 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
+          "last_update": "2026-12-26T19:56:30Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Manchester United",
-                  "price": 2.04
+                  "price": 2.06
                 },
                 {
                   "name": "Nottingham Forest",
-                  "price": 3.46
+                  "price": 3.5
                 },
                 {
                   "name": "Draw",
-                  "price": 3.78
+                  "price": 3.84
                 }
               ]
             },
@@ -2078,7 +704,7 @@
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:50Z",
           "markets": [
             {
               "key": "h2h",
@@ -2089,11 +715,11 @@
                 },
                 {
                   "name": "Crystal Palace",
-                  "price": 7.8
+                  "price": 7.95
                 },
                 {
                   "name": "Draw",
-                  "price": 5.09
+                  "price": 5.04
                 }
               ]
             },
@@ -2102,12 +728,12 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.97,
+                  "price": 2.05,
                   "point": 3
                 },
                 {
                   "name": "Under",
-                  "price": 1.91,
+                  "price": 1.85,
                   "point": 3
                 }
               ]
@@ -2117,7 +743,7 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-12-25T21:07:28Z",
+          "last_update": "2026-12-26T19:56:32Z",
           "markets": [
             {
               "key": "h2h",
@@ -2128,11 +754,11 @@
                 },
                 {
                   "name": "Crystal Palace",
-                  "price": 7.86
+                  "price": 7.89
                 },
                 {
                   "name": "Draw",
-                  "price": 4.96
+                  "price": 4.92
                 }
               ]
             },
@@ -2156,7 +782,7 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-12-25T21:07:40Z",
+          "last_update": "2026-12-26T19:55:47Z",
           "markets": [
             {
               "key": "h2h",
@@ -2195,14 +821,14 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-12-25T21:07:34Z",
+          "last_update": "2026-12-26T19:56:33Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Arsenal",
-                  "price": 1.45
+                  "price": 1.44
                 },
                 {
                   "name": "Crystal Palace",
@@ -2210,7 +836,7 @@
                 },
                 {
                   "name": "Draw",
-                  "price": 5.03
+                  "price": 5.08
                 }
               ]
             },
@@ -2224,7 +850,7 @@
                 },
                 {
                   "name": "Under",
-                  "price": 2.47,
+                  "price": 2.46,
                   "point": 2.5
                 }
               ]
@@ -2234,7 +860,7 @@
         {
           "key": "williamhill",
           "title": "William Hill",
-          "last_update": "2026-12-25T21:07:33Z",
+          "last_update": "2026-12-26T19:56:39Z",
           "markets": [
             {
               "key": "h2h",
@@ -2258,22 +884,22 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:26Z",
+          "last_update": "2026-12-26T19:56:30Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
                   "name": "Arsenal",
-                  "price": 1.41
+                  "price": 1.42
                 },
                 {
                   "name": "Crystal Palace",
-                  "price": 7.7
+                  "price": 7.8
                 },
                 {
                   "name": "Draw",
-                  "price": 4.9
+                  "price": 5
                 }
               ]
             },
@@ -2297,27 +923,1034 @@
       ]
     },
     {
-      "id": "dfd908bad3a3bfcae9e08bf128273b18",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-25T22:00:00Z",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Philadelphia 76ers",
+      "id": "7b8e9fbe2e01f6d226912da50200056b",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Brighton and Hove Albion",
       "bookmakers": [
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:45Z",
+          "last_update": "2026-12-26T19:56:50Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Los Angeles Lakers",
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.53
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.33
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.99,
+                  "point": 2.75
+                },
+                {
+                  "name": "Under",
+                  "price": 1.85,
+                  "point": 2.75
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.48
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.42
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.77,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.08,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.67
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.74
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.62
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.83,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.14,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.45
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.62
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.52
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.5
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.79,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 2.05,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-26T19:56:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.58
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.92
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.55
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "outcomes": [
+                {
+                  "name": "Brighton and Hove Albion",
+                  "price": 2.62
+                },
+                {
+                  "name": "Tottenham Hotspur",
+                  "price": 2.98
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "11f8dde7b5944d106be79aee8c88f4db",
+      "sport_key": "soccer_epl",
+      "sport_title": "EPL",
+      "commence_time": "2026-12-29T19:30:00Z",
+      "home_team": "Hull City",
+      "away_team": "Leeds United",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:50Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.52
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.83
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.53
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.85,
+                  "point": 2.25
+                },
+                {
+                  "name": "Under",
+                  "price": 1.98,
+                  "point": 2.25
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:32Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.55
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.82
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.11,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.74,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:33Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.83
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.85
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.74
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.17,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.81,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:39Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.4
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.75
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.4
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:30Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.7
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.8
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.64
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 2.1,
+                  "point": 2.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.75,
+                  "point": 2.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betfair_ex_eu",
+          "title": "Betfair",
+          "last_update": "2026-12-26T19:56:44Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 4.9
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.87
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.65
+                }
+              ]
+            },
+            {
+              "key": "h2h_lay",
+              "outcomes": [
+                {
+                  "name": "Hull City",
+                  "price": 5.1
+                },
+                {
+                  "name": "Leeds United",
+                  "price": 1.89
+                },
+                {
+                  "name": "Draw",
+                  "price": 3.75
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9309de3312832381732f0c61d63dbf50",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-26T20:40:00Z",
+      "home_team": "Atlanta Hawks",
+      "away_team": "Charlotte Hornets",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.48
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.44
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.45
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.85
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 212
+                },
+                {
+                  "name": "Under",
+                  "price": 1.89,
+                  "point": 212
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.49
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.44
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.75
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Atlanta Hawks",
+                  "price": 1.46
+                },
+                {
+                  "name": "Charlotte Hornets",
+                  "price": 2.7
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 211.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 211.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d44f442ccd625d5aa74066003030039",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-26T22:10:00Z",
+      "home_team": "Utah Jazz",
+      "away_team": "Indiana Pacers",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.69
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.27
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 232.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 232.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.65
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 232.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 232.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.7
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.21
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 232.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 232.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.71
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.22
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 232.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 232.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.67
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 232.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 232.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Indiana Pacers",
+                  "price": 1.68
+                },
+                {
+                  "name": "Utah Jazz",
+                  "price": 2.18
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 233.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.83,
+                  "point": 233.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d9c0710852c86a326f1fc450fb4c25cd",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-26T23:10:00Z",
+      "home_team": "Brooklyn Nets",
+      "away_team": "New Orleans Pelicans",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brooklyn Nets",
                   "price": 1.81
                 },
                 {
-                  "name": "Philadelphia 76ers",
+                  "name": "New Orleans Pelicans",
+                  "price": 2.13
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 223.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 223.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brooklyn Nets",
+                  "price": 1.75
+                },
+                {
+                  "name": "New Orleans Pelicans",
+                  "price": 2.05
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 223.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 223.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brooklyn Nets",
+                  "price": 1.75
+                },
+                {
+                  "name": "New Orleans Pelicans",
+                  "price": 2.13
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 224
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 224
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Brooklyn Nets",
+                  "price": 1.75
+                },
+                {
+                  "name": "New Orleans Pelicans",
                   "price": 2.15
                 }
               ]
@@ -2327,32 +1960,32 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.94,
-                  "point": 218.5
+                  "price": 1.92,
+                  "point": 223.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.94,
-                  "point": 218.5
+                  "price": 1.95,
+                  "point": 223.5
                 }
               ]
             }
           ]
         },
         {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:19Z",
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Los Angeles Lakers",
+                  "name": "Brooklyn Nets",
                   "price": 1.8
                 },
                 {
-                  "name": "Philadelphia 76ers",
+                  "name": "New Orleans Pelicans",
                   "price": 2
                 }
               ]
@@ -2362,118 +1995,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.88,
-                  "point": 218.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.88,
-                  "point": 218.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:06:35Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Lakers",
-                  "price": 1.85
-                },
-                {
-                  "name": "Philadelphia 76ers",
-                  "price": 2
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.92,
-                  "point": 219.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 219.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:46Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Lakers",
-                  "price": 1.79
-                },
-                {
-                  "name": "Philadelphia 76ers",
-                  "price": 2.09
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 218.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.93,
-                  "point": 218.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:14Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Los Angeles Lakers",
-                  "price": 1.91
-                },
-                {
-                  "name": "Philadelphia 76ers",
-                  "price": 1.91
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
                   "price": 1.91,
-                  "point": 220.5
+                  "point": 223.5
                 },
                 {
                   "name": "Under",
                   "price": 1.91,
-                  "point": 220.5
+                  "point": 223.5
                 }
               ]
             }
@@ -2482,18 +2010,18 @@
         {
           "key": "marathonbet",
           "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:34Z",
+          "last_update": "2026-12-26T19:56:04Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Los Angeles Lakers",
-                  "price": 1.76
+                  "name": "Brooklyn Nets",
+                  "price": 1.72
                 },
                 {
-                  "name": "Philadelphia 76ers",
-                  "price": 2.06
+                  "name": "New Orleans Pelicans",
+                  "price": 2.11
                 }
               ]
             },
@@ -2502,13 +2030,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.95,
-                  "point": 219.5
+                  "price": 1.87,
+                  "point": 223.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.83,
-                  "point": 219.5
+                  "price": 1.9,
+                  "point": 223.5
                 }
               ]
             }
@@ -2517,133 +2045,28 @@
       ]
     },
     {
-      "id": "2b7218aa25cf98318a40e6f2469a5c5d",
+      "id": "a6fc2e76df6f3a0287aa5dd686ed7adf",
       "sport_key": "basketball_nba",
       "sport_title": "NBA",
-      "commence_time": "2026-12-26T01:00:00Z",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Oklahoma City Thunder",
+      "commence_time": "2026-12-27T00:10:00Z",
+      "home_team": "Orlando Magic",
+      "away_team": "Toronto Raptors",
       "bookmakers": [
         {
           "key": "pinnacle",
           "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:45Z",
+          "last_update": "2026-12-26T19:56:43Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Minnesota Timberwolves",
+                  "name": "Orlando Magic",
                   "price": 1.62
                 },
                 {
-                  "name": "Oklahoma City Thunder",
-                  "price": 2.47
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.93,
-                  "point": 223.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.96,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "betsson",
-          "title": "Betsson",
-          "last_update": "2026-12-25T21:07:19Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Minnesota Timberwolves",
-                  "price": 1.53
-                },
-                {
-                  "name": "Oklahoma City Thunder",
+                  "name": "Toronto Raptors",
                   "price": 2.45
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.9,
-                  "point": 223.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.86,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "coolbet",
-          "title": "Coolbet",
-          "last_update": "2026-12-25T21:06:35Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Minnesota Timberwolves",
-                  "price": 1.57
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": 2.47
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.92,
-                  "point": 223.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.92,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "onexbet",
-          "title": "1xBet",
-          "last_update": "2026-12-25T21:07:46Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Minnesota Timberwolves",
-                  "price": 1.56
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": 2.54
                 }
               ]
             },
@@ -2653,127 +2076,12 @@
                 {
                   "name": "Over",
                   "price": 1.95,
-                  "point": 223.5
+                  "point": 215.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.92,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:14Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Minnesota Timberwolves",
-                  "price": 1.5
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": 2.6
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 223.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Minnesota Timberwolves",
-                  "price": 1.53
-                },
-                {
-                  "name": "Oklahoma City Thunder",
-                  "price": 2.49
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.9,
-                  "point": 223.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.87,
-                  "point": 223.5
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "85a2379bc49135f2759709e55af0c4c6",
-      "sport_key": "basketball_nba",
-      "sport_title": "NBA",
-      "commence_time": "2026-12-26T03:30:00Z",
-      "home_team": "Golden State Warriors",
-      "away_team": "Denver Nuggets",
-      "bookmakers": [
-        {
-          "key": "pinnacle",
-          "title": "Pinnacle",
-          "last_update": "2026-12-25T21:07:45Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Denver Nuggets",
-                  "price": 1.57
-                },
-                {
-                  "name": "Golden State Warriors",
-                  "price": 2.52
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 2.01,
-                  "point": 236.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.87,
-                  "point": 236.5
+                  "price": 1.93,
+                  "point": 215.5
                 }
               ]
             }
@@ -2782,18 +2090,18 @@
         {
           "key": "betsson",
           "title": "Betsson",
-          "last_update": "2026-12-25T21:07:19Z",
+          "last_update": "2026-12-26T19:56:18Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Denver Nuggets",
-                  "price": 1.53
+                  "name": "Orlando Magic",
+                  "price": 1.6
                 },
                 {
-                  "name": "Golden State Warriors",
-                  "price": 2.45
+                  "name": "Toronto Raptors",
+                  "price": 2.3
                 }
               ]
             },
@@ -2802,13 +2110,13 @@
               "outcomes": [
                 {
                   "name": "Over",
-                  "price": 1.9,
-                  "point": 236.5
+                  "price": 1.88,
+                  "point": 215.5
                 },
                 {
                   "name": "Under",
-                  "price": 1.86,
-                  "point": 236.5
+                  "price": 1.88,
+                  "point": 215.5
                 }
               ]
             }
@@ -2817,18 +2125,18 @@
         {
           "key": "coolbet",
           "title": "Coolbet",
-          "last_update": "2026-12-25T21:06:35Z",
+          "last_update": "2026-12-26T19:56:00Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Denver Nuggets",
-                  "price": 1.55
+                  "name": "Orlando Magic",
+                  "price": 1.61
                 },
                 {
-                  "name": "Golden State Warriors",
-                  "price": 2.53
+                  "name": "Toronto Raptors",
+                  "price": 2.4
                 }
               ]
             },
@@ -2838,12 +2146,12 @@
                 {
                   "name": "Over",
                   "price": 1.91,
-                  "point": 235.5
+                  "point": 215.5
                 },
                 {
                   "name": "Under",
                   "price": 1.93,
-                  "point": 235.5
+                  "point": 215.5
                 }
               ]
             }
@@ -2852,87 +2160,17 @@
         {
           "key": "onexbet",
           "title": "1xBet",
-          "last_update": "2026-12-25T21:07:46Z",
+          "last_update": "2026-12-26T19:56:17Z",
           "markets": [
             {
               "key": "h2h",
               "outcomes": [
                 {
-                  "name": "Denver Nuggets",
-                  "price": 1.51
+                  "name": "Orlando Magic",
+                  "price": 1.61
                 },
                 {
-                  "name": "Golden State Warriors",
-                  "price": 2.66
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.96,
-                  "point": 235.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 235.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "williamhill",
-          "title": "William Hill",
-          "last_update": "2026-12-25T21:07:14Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Denver Nuggets",
-                  "price": 1.53
-                },
-                {
-                  "name": "Golden State Warriors",
-                  "price": 2.5
-                }
-              ]
-            },
-            {
-              "key": "totals",
-              "outcomes": [
-                {
-                  "name": "Over",
-                  "price": 1.91,
-                  "point": 235.5
-                },
-                {
-                  "name": "Under",
-                  "price": 1.91,
-                  "point": 235.5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "key": "marathonbet",
-          "title": "Marathon Bet",
-          "last_update": "2026-12-25T21:07:34Z",
-          "markets": [
-            {
-              "key": "h2h",
-              "outcomes": [
-                {
-                  "name": "Denver Nuggets",
-                  "price": 1.56
-                },
-                {
-                  "name": "Golden State Warriors",
+                  "name": "Toronto Raptors",
                   "price": 2.42
                 }
               ]
@@ -2942,13 +2180,743 @@
               "outcomes": [
                 {
                   "name": "Over",
+                  "price": 1.95,
+                  "point": 215.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.92,
+                  "point": 215.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Orlando Magic",
+                  "price": 1.57
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": 2.38
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
                   "price": 1.91,
-                  "point": 235.5
+                  "point": 215.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 215.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Orlando Magic",
+                  "price": 1.58
+                },
+                {
+                  "name": "Toronto Raptors",
+                  "price": 2.38
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 215.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.87,
+                  "point": 215.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3301eda55963f5f3b07831c63daf38c8",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "home_team": "Chicago Bulls",
+      "away_team": "Detroit Pistons",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.55
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.58
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.92,
+                  "point": 225
+                },
+                {
+                  "name": "Under",
+                  "price": 1.97,
+                  "point": 225
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.45
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.53
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 226.5
                 },
                 {
                   "name": "Under",
                   "price": 1.86,
-                  "point": 235.5
+                  "point": 226.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.47
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.57
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 225.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 225.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.56
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.55
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.94,
+                  "point": 225.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 225.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.5
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.53
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.8,
+                  "point": 224.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.95,
+                  "point": 224.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Chicago Bulls",
+                  "price": 2.52
+                },
+                {
+                  "name": "Detroit Pistons",
+                  "price": 1.52
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.89,
+                  "point": 225.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 225.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c93e7c4124dedbbbdae8c014f49b46ce",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Phoenix Suns",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.73
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.24
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.94,
+                  "point": 220.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.94,
+                  "point": 220.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.68
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.88,
+                  "point": 220.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.88,
+                  "point": 220.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.71
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.2
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 221
+                },
+                {
+                  "name": "Under",
+                  "price": 1.9,
+                  "point": 221
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.77
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.12
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 220.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 220.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.7
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.15
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 220.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 220.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Dallas Mavericks",
+                  "price": 1.74
+                },
+                {
+                  "name": "Phoenix Suns",
+                  "price": 2.08
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.96,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.82,
+                  "point": 221.5
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "sport_key": "basketball_nba",
+      "sport_title": "NBA",
+      "commence_time": "2026-12-27T03:40:00Z",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Memphis Grizzlies",
+      "bookmakers": [
+        {
+          "key": "pinnacle",
+          "title": "Pinnacle",
+          "last_update": "2026-12-26T19:56:43Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 3.95
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.29
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.93,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 221.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "betsson",
+          "title": "Betsson",
+          "last_update": "2026-12-26T19:56:18Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 3.7
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.24
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.9,
+                  "point": 222.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.86,
+                  "point": 222.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "coolbet",
+          "title": "Coolbet",
+          "last_update": "2026-12-26T19:56:00Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 3.9
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.28
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 221
+                },
+                {
+                  "name": "Under",
+                  "price": 1.93,
+                  "point": 221
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "onexbet",
+          "title": "1xBet",
+          "last_update": "2026-12-26T19:56:17Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 3.89
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.28
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.91,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.96,
+                  "point": 221.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "williamhill",
+          "title": "William Hill",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 4
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.25
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.95,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.8,
+                  "point": 221.5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "marathonbet",
+          "title": "Marathon Bet",
+          "last_update": "2026-12-26T19:56:04Z",
+          "markets": [
+            {
+              "key": "h2h",
+              "outcomes": [
+                {
+                  "name": "Los Angeles Clippers",
+                  "price": 3.82
+                },
+                {
+                  "name": "Memphis Grizzlies",
+                  "price": 1.26
+                }
+              ]
+            },
+            {
+              "key": "totals",
+              "outcomes": [
+                {
+                  "name": "Over",
+                  "price": 1.86,
+                  "point": 221.5
+                },
+                {
+                  "name": "Under",
+                  "price": 1.91,
+                  "point": 221.5
                 }
               ]
             }
